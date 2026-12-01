@@ -170,5 +170,6 @@ cython_debug/
 #  They contain information about how to display folders when the user opens them.
 .DS_Store
 
-/coursework
+/coursework_one
+/coursework_two
 /.claude
